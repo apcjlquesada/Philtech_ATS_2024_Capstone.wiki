@@ -2,11 +2,11 @@ Jose Eugenio Quesada
 
 “Joe Gene”  
   
-Teacher at Asia Pacific College since 2001  
+Teacher at Asia Pacific College 
   
 Subjects taught last term:  
 Systems Analysis and Detailed Design  
-Project Manaagement  
+Project Management  
 Introduction to Systems Analysis and Design  
 
 
