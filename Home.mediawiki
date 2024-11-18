@@ -10,7 +10,8 @@ Group
 
 ==Group 02 ==
 *Group Name: JadJanKen
-**Team Leader: Jan Terrence Francisco (Babs)
+**Team Leader: 
+***Jan Terrence Francisco (Babs)
 **Group Members:
 ***Jade Keisha Tarrobal (Jade)
 ***Ken Angelo Carangan (Kiko)
