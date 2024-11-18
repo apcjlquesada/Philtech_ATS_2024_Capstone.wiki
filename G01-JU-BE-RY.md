@@ -1,7 +1,7 @@
 
 ##  Project Idea
 ### JuBeRy Asset Movement
-== The objective of this project is to develop an Asset Management System designed to streamline the management, tracking, and categorization of computer assets. This system will enable users to efficiently monitor asset inventory, maintain accurate records, and organize resources based on specific categories. By implementing this solution, users can enhance operational efficiency, ensure proper asset utilization, and simplify the tracking of computer-related resources throughout their lifecycle.==
+==The objective of this project is to develop an Asset Management System designed to streamline the management, tracking, and categorization of computer assets. This system will enable users to efficiently monitor asset inventory, maintain accurate records, and organize resources based on specific categories. By implementing this solution, users can enhance operational efficiency, ensure proper asset utilization, and simplify the tracking of computer-related resources throughout their lifecycle. ==
 ## Goals of your project
 Asset Tracking: Allow users to add new assets, view asset details, update them, and delete them as needed.
  
