@@ -56,7 +56,8 @@ Team Leader create a github repository for your project
 Parameters for your Capstone project:  
 - Use at least one course technology from the courses you took as part of your project.  
 - Create the start of a working prototype hosted on a publicly accessible Cloud platform (Azure, Google, or Github Codespaces)  
-- Use a framework   
+- Use a framework
+- Include an innovation using AI   
 - All Team members should code   
 - Each Team member should contribute via commits to your github project repository.
 
