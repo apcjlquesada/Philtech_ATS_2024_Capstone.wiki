@@ -23,4 +23,4 @@ Backend: SQL Database
 Version Control: GitHub:
 
 ## Github project repository
-https://github.com/BenedictoLucido/JuBeRy
+https://github.com/BenedictoLucido/JuBeRy-APC/invitations
