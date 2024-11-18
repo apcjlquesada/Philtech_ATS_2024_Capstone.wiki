@@ -6,10 +6,10 @@ Group
 ==Group 01 ==
 *Group Name: JU BE RY
 **Team Leader: 
-Crystal Joy Trivino (Tal)
+***Crystal Joy Trivino (Tal)
 **Group Members:
-Julius Edreen Cachila (Edreen / JC)
-Benedicto Lucido Jr. (Ben)
+***Julius Edreen Cachila (Edreen / JC)
+***Benedicto Lucido Jr. (Ben)
 
 ==Group 02 ==
 *Group Name: JadJanKen
