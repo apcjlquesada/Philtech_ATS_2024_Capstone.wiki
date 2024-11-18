@@ -15,13 +15,12 @@ Track time spent on projects: This is the most basic goal of a timesheet tracker
 * As an admin, we want to easily moderate the employees' in and out of work.
 
 ## Wireframes / Mockup
-* Registration Page
-A page where the users will register using their company information and generate code that will be used for time-in and time-out if the user type is 'Launchpad Trainee.
-* Login Page
+* **Registration Page:** A page where the users will register using their company information and generate code that will be used for time-in and time-out if the user type is 'Launchpad Trainee.
+* **Login Page:**
 A page that only Managers & HR user type can login to view and approve/reject the input of every launchpad trainees. Logging in as an admin will redirect the application to the admin page
-* Scanner Page
+* **Scanner Page:**
 A page where the application scans a QR code that requires a password for time-in and accomplishment/learning input for time-out.
-* Admin Page
+* **Admin Page:** A page where users with manager & HR user type have access. This page will be used to view the timesheet reports and has a filter feature to filter the data.
 
 
 ## Tech Stack
