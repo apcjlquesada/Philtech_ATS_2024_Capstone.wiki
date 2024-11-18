@@ -53,7 +53,7 @@ Team Leader create a github repository for your project
 - Add me (github username: apcjlquesada) to your repository  
 
 
-Parameters for your Capstone project:  
+# Parameters for your Capstone project:  
 - Use at least one course technology from the courses you took as part of your project.  
 - Create the start of a working prototype hosted on a publicly accessible Cloud platform (Azure, Google, or Github Codespaces)  
 - Use a framework
@@ -61,6 +61,30 @@ Parameters for your Capstone project:
 - All Team members should code   
 - Each Team member should contribute via commits to your github project repository.
 
+
+
+# Day 3 Deliverables:
+
+## Presentation duration: 20 minutes  
+* 10 minutes presentation  
+    * Divide your presentation among all team members. 
+    * Post the name and a picture of the assigned presenter for each slide.  
+* 10 minutes question and answer.  
+  
+## Powerpoint presentation with the following content:  
+- Introduction   
+    - Group name, project name  
+    - Team (include a picture of each team member).  
+- Project Idea  
+- Goal of your project  
+- User Stories  
+- Wireframes / Mockup  
+- Tech Stack 
+    * Identify which technologies were used from your completed courses.  
+- Github repository   
+- Demo of your initial prototype on a publicly accessible cloud hosted service. (MS Azure,Google,Github Codespaces)  
+- Individual contributions to your project  
+    * Include list of individual commits per team member.  
 
 
 
