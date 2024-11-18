@@ -1,5 +1,5 @@
 ##  Project Idea
-Website Timesheet Tracker /w QR Code
+Website/Mobile Application Timesheet Tracker /w QR Code
 
 ## Goals of your project
 Track time spent on projects: This is the most basic goal of a timesheet tracker. It allows you to see how much time is being spent on each project, and how that time is being allocated among different tasks.
