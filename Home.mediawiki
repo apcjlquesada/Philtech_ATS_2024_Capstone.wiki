@@ -2,37 +2,39 @@ Welcome to the Philtech_ATS_2024_Capstone wiki!
 
 Group 
 <h4>Philtech Accelerated Tech Series  Capstone Workshop </h4>
-Group 01
-Group Name
-Team Leader
-Group Members
 
-Group 02
-Group Name
-Team Leader
-Group Members
+==Group 01 ==
+*Group Name:
+**Team Leader: Crystal Joy DS Trivino 
+**Group Members:
 
-Group 03
-Group Name
-Team Leader
-Group Members
+==Group 02 ==
+*Group Name:
+**Team Leader: 
+**Group Members:
 
-Group 04
-Group Name
-Team Leader
-Group Members
+==Group 03 ==
+*Group Name:
+**Team Leader:
+**Group Members:
 
-Group 05
-Group Name
-Team Leader
-Group Members
+==Group 04 ==
+*Group Name:
+**Team Leader:
+**Group Members:
 
-Group 06
-Group Name
-Team Leader
-Group Members
+==Group 05 ==
+*Group Name:
+**Team Leader:
+**Group Members:
 
-Group 07
-Group Name
-Team Leader
-Group Members
+==Group 06 ==
+*Group Name:
+**Team Leader:
+**Group Members:
+
+==Group 07 ==
+*Group Name:
+**Team Leader: 
+**Group Members:
+
