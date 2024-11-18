@@ -20,11 +20,11 @@ Track time spent on projects: This is the most basic goal of a timesheet tracker
 * Admin Page
 
 ## Tech Stack
-# Framework
+### Framework
 * Flutter Framework
-# Database
+### Database
 * MySQL
-# Programming Language
+###  Programming Language
 * Dart Language
 
 ## Github project repository
