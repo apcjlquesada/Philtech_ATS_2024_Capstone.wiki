@@ -3,52 +3,59 @@ Welcome to the Philtech_ATS_2024_Capstone wiki!
 Group 
 <h4>Philtech Accelerated Tech Series  Capstone Workshop </h4>
 
-==Group 01 ==
-*Group Name: JU BE RY
+==Group 01 JU BE RY  ==
+*[[G01 JU BE RY|JU BE RY ]]
 **Team Leader: 
 ***Crystal Joy Trivino (Tal)
 **Group Members:
 ***Julius Edreen Cachila (Edreen / JC)
 ***Benedicto Lucido Jr. (Ben)
 
-==Group 02 ==
-*Group Name: JadJanKen
+==Group 02 JadJanKen==
+* [[G02 JadJanKen|JadJanKen]]
 **Team Leader: 
 ***Jan Terence Francisco (Babs)
 **Group Members:
 ***Jade Keisha Tarrobal (Jade)
 ***Ken Angelo Carangan (Kiko)
 
-==Group 03 ==
-*Group Name: JDK
+==Group 03 JDK==
+*[[G03 JDK|JDK]]
 **Team Leader: Kyle Hilary Encarnacion
 **Group Members:
 ***Jericho Kyle Gan
 ***Dale Holden Garcia
 
-==Group 04 ==
-*Group Name: Cloud Boyz
+==Group 04 Cloud Boyz==
+*[[G04 Cloud Boyz|Cloud Boyz]]
 **Team Leader: 
 ***Rysal Rosel (Ryry)
 **Group Members:
 ***Ian Onrubia (Yanyan)
 ***Jufel Ellema (Pelpel)
 
-==Group 05 ==
-*Group Name: CB 5
-**Team Leader: Ivan Abalos
+==Group 05 CB 5==
+*[[G05 CB 5|CB 5]]
+**Team Leader: 
+***Ivan Abalos
 **Group Members:
-Rafal Gonzales
-Juan Miguel Omaña
+***Rafal Gonzales
+***Juan Miguel Omaña
 
 
-==Group 06 ==
-*Group Name: MaCaRen-a
-**Team Leader: Renzy Biron
-**Group Members: Cairns Dela Paz, Marifel Calibuso
+==Group 06 MaCaRen-a==
+*[[G06 MaCaRen-a|MaCaRen-a]]
+**Team Leader: 
+***Renzy Biron
+**Group Members: 
+***Cairns Dela Paz
+***Marifel Calibuso
 
-==Group 07 ==
-*Group Name: Philtech Group 7
-**Team Leader: Archerd Alconaba
-**Group Members: Jv Reyes, Allen Diaz
+==Group 07 Philtech Group 7==
+*[[G07 Philtech Group 7|Philtech Group 7]]
+**Team Leader: 
+***Archerd Alconaba
+**Group Members: 
+***Jv Reyes
+***Allen Diaz
 
