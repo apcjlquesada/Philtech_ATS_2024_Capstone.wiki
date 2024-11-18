@@ -1,5 +1,6 @@
 
 ##  Project Idea
+The goal of this project is to build an Asset Management System that allows users to manage, track, and categorize computer assets.
 ### JuBeRy Asset Movement
 ## Goals of your project
 ## User Stories
