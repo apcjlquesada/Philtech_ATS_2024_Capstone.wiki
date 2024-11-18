@@ -19,4 +19,4 @@ Track time spent on projects: This is the most basic goal of a timesheet tracker
 * Html
 
 ## Github project repository
-https://github.com/[kylehilaryy/JDK](https://github.com/kylehilaryy/JDK)
+https://github.com/kylehilaryy/JDK  
