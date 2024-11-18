@@ -1,0 +1,66 @@
+Jose Eugenio Quesada
+
+“Joe Gene”  
+  
+Teacher at Asia Pacific College since 2001  
+  
+Subjects taught last term:  
+Systems Analysis and Detailed Design  
+Project Manaagement  
+Introduction to Systems Analysis and Design  
+
+
+Role Expectations: Guide the trainees in developing a capstone project based on the topics they’ve covered.   
+  
+This involves:  
+
+1. Providing project mechanics and requirements.  
+2. Assigning either group or individual projects.  
+3. Overseeing their work and facilitating their presentations on the 3rd day.  
+
+Full Name  
+Nick Name  
+Age  
+School graduated from  
+Course   
+Previous work experience  
+Why did you join this program : Launchpad  bootcamp  for Philtech employees  
+What are your career goals  
+  
+  
+Group Name  
+Group Members  
+Top 3 interests per group member  
+Possible project ideas  
+  
+Project Idea  
+Goals of your project  
+User Stories  
+Wireframes / Mockup  
+Tech Stack  
+Use Github   
+
+https://github.com/apcjlquesada/Philtech_ATS_2024_Capstone  
+
+Login to your github account   
+
+Edit your group information in the page below  
+https://github.com/apcjlquesada/Philtech_ATS_2024_Capstone/wiki  
+
+
+Team Leader create a github repository for your project  
+- Add your group members to your repository  
+- Add me (github username: apcjlquesada) to your repository  
+
+
+Parameters for your Capstone project:  
+- Use at least one course technology from the courses you took as part of your project.  
+- Create the start of a working prototype hosted on a publicly accessible Cloud platform (Azure, Google, or Github Codespaces)  
+- Use a framework   
+- All Team members should code   
+- Each Team member should contribute via github commits  
+
+
+
+
+
