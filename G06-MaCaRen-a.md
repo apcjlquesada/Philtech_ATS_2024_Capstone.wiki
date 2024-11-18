@@ -16,8 +16,8 @@
 * User will now wait for his order to be delivered in his designated workstation
 
 ## Wireframes / Mockup
-* Login Page - It will ask the user to input his company email and created password to access the website. Resetting
-* Home Page - It will display the "Lunch" and "Snack" section at the navbar to show the available foods for the day
+* Login Page - It will ask the user to input his company email and created password to access the website. Alternatively, the user can also change his password in case of forgotten password
+* Home Page - It will display the "Lunch" section at the navbar to show the available foods for the day. In the "Featured" section, the user will be notified the
 * Cart Page - It will display all the added food items that user has selected. Editing his order can also be made in this page before checking out his order
 * Check Out Page - It will 
 
