@@ -32,9 +32,12 @@ Track time spent on projects: This is the most basic goal of a timesheet tracker
 
 
 ## Tech Stack
-### **Framework:** *Flutter Framework
-### **Database:** *MySQL
-###  **Programming Language:** *Dart Language
+### **Framework:** 
+* Flutter Framework
+### **Database:** 
+* MySQL
+###  **Programming Language:** 
+* Dart Language
 
 ## Github project repository
 https://github.com/kylehilaryy/JDK 
