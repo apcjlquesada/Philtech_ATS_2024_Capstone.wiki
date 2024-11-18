@@ -15,7 +15,7 @@ User – C R U D
 Asset Movement – Figma
 ## Tech Stack
 Frontend: React.js
-Backend: SQL Database
+Backend: SQL Database and Laravel
 Version Control: GitHub:
 ## Github project repository
 https://github.com/BenedictoLucido/JuBeRy
