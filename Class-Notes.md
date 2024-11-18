@@ -58,7 +58,7 @@ Parameters for your Capstone project:
 - Create the start of a working prototype hosted on a publicly accessible Cloud platform (Azure, Google, or Github Codespaces)  
 - Use a framework   
 - All Team members should code   
-- Each Team member should contribute via github commits  
+- Each Team member should contribute via commits to your github project repository.
 
 
 
