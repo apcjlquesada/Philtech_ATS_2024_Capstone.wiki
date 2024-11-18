@@ -1,0 +1,11 @@
+Welcome to the Philtech_ATS_2024_Capstone wiki!
+
+Group 
+<h4>Philtech Accelerated Tech Series  Capstone Workshop </h4>
+* [[G01 | Group 01 ]]
+* [[G02| Group 02 ]]
+* [[G03| Group 03 ]]
+* [[G04| Group 04 ]]
+* [[G05| Group 05 ]]
+* [[G06| Group 06 ]]
+* [[G07| Group 07 ]]
