@@ -1,7 +1,7 @@
 ##  Project Idea
-Expense Tracker
+A tracker wherein people can track their own budget and expenses
 ## Goals of your project
-Develop a system wherein people can use it to track their own expenses.
+Help people manage their own budget.
 ## User Stories
 ## Wireframes / Mockup
 * Registration Page
