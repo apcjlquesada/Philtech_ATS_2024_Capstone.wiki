@@ -16,6 +16,6 @@ Expense Tracker is designed to help individuals monitor, categorize, and manage 
 ## Tech Stack
 * PHP
 * PL/SQL
-*Slim PHP
+* Slim PHP
 ## Github project repository
 https://github.com/Cherdman07/Expense-Tracker
