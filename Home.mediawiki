@@ -20,9 +20,11 @@ Group
 ***Ken Angelo Carangan (Kiko)
 
 ==Group 03 ==
-*Group Name:
-**Team Leader:
+*Group Name: JDK
+**Team Leader: Kyle Hilary Encarnacion
 **Group Members:
+***Jericho Kyle Gan
+***Dale Holden Garcia
 
 ==Group 04 ==
 *Group Name:
@@ -40,7 +42,7 @@ Group
 **Group Members: Cairns Dela Paz, Marifel Calibuso
 
 ==Group 07 ==
-*Group Name: Philtech Group 7
-**Team Leader: Archerd Alconaba
-**Group Members: Jv Reyes, Allen Diaz
+*Group Name:
+**Team Leader: 
+**Group Members:
 
