@@ -21,3 +21,4 @@ The proposed project is an expense tracker that would as the title says an appli
 * Database: Postgre SQL
 
 ## Github project repository
+https://github.com/jtfrancisco0121/JadJanKen
