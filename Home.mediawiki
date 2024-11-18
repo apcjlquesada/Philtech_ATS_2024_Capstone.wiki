@@ -4,9 +4,11 @@ Group
 <h4>Philtech Accelerated Tech Series  Capstone Workshop </h4>
 
 ==Group 01 ==
-*Group Name:
-**Team Leader:
+*Group Name: JU BE RY
+**Team Leader: Crystal Joy Trivino (Tal)
 **Group Members:
+Julius Edreen Cachila (Edreen / JC)
+Benedicto Lucido Jr. (Ben)
 
 ==Group 02 ==
 *Group Name: JadJanKen
