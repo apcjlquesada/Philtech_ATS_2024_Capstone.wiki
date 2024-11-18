@@ -16,8 +16,8 @@ The proposed project is an expense tracker that would as the title says an appli
 
 ## Tech Stack
 
-*Front-End: React.Js
-*Back-End: Python (Flask*)
-*Database: Postgre SQL
+* Front-End: React.Js
+* Back-End: Python (Flask*)
+* Database: Postgre SQL
 
 ## Github project repository
