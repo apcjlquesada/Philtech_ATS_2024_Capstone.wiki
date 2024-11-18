@@ -10,7 +10,6 @@ Expense Tracker is designed to help individuals monitor, categorize, and manage 
 * As a user, we to Add daily expenses to track spending.
 * As a user, we to Categorize expenses for better insights.
 * As a user, we to View reports and charts to analyze spending.
-* As a user, we to Export data to CSV or PDF files.
 ## Wireframes / Mockup
 * Registration Page
 * Home page
