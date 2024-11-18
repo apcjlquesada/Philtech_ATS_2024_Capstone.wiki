@@ -15,21 +15,26 @@ Track time spent on projects: This is the most basic goal of a timesheet tracker
 * As an admin, we want to easily moderate the employees' in and out of work.
 
 ## Wireframes / Mockup
-* **Registration Page:** A page where the users will register using their company information and generate code that will be used for time-in and time-out if the user type is 'Launchpad Trainee.
+* **Registration Page:** 
+* A page where users can register using their company information.
+* For "Launchpad Trainee" users, a unique code will be generated for time-in and time-out purposes.
 * **Login Page:**
-A page that only Managers & HR user type can login to view and approve/reject the input of every launchpad trainees. Logging in as an admin will redirect the application to the admin page
+* A page exclusively for "Manager" and "HR" user types to log in.
+* Upon successful login, these users can view and approve/reject time entries submitted by Launchpad Trainees.
+* Admin login redirects to the Admin Page.
 * **Scanner Page:**
-A page where the application scans a QR code that requires a password for time-in and accomplishment/learning input for time-out.
-* **Admin Page:** A page where users with manager & HR user type have access. This page will be used to view the timesheet reports and has a filter feature to filter the data.
+* A page where the application scans a QR code.
+* A password is required for time-in.
+* Accomplishment/learning input is required for time-out.
+* **Admin Page:** 
+* Accessible to "Manager" and "HR" user types.
+* This page displays timesheet reports and offers a filter feature to refine the data.
 
 
 ## Tech Stack
-### Framework
-* Flutter Framework
-### Database
-* MySQL
-###  Programming Language
-* Dart Language
+### **Framework:** Flutter Framework
+### **Database** MySQL
+###  **Programming Language** Dart Language
 
 ## Github project repository
 https://github.com/kylehilaryy/JDK 
