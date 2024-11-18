@@ -35,9 +35,12 @@ Group
 ***Rysal Rosel (Ryry)
 
 ==Group 05 ==
-*Group Name:
-**Team Leader:
+*Group Name: CB 5
+**Team Leader: Ivan Abalos
 **Group Members:
+Rafal Gonzales
+Juan Miguel Omaña
+
 
 ==Group 06 ==
 *Group Name: MaCaRen-a
