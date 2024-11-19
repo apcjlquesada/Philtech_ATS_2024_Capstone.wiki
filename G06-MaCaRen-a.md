@@ -34,7 +34,7 @@ ADMIN SIDE
 * User Page: It will display a list of all registered users on the website.
 
 ## Tech Stack
-* Front-End: HTML, CSS and JavaScript
+* Front-End: HTML, CSS and Python, Django
 * Back-End: Python and MySQL
 
 ## Github project repository
