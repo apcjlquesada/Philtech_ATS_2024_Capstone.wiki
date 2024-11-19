@@ -12,10 +12,15 @@ Expense Tracker is designed to help individuals monitor, categorize, and manage 
 * As a user, we to View reports and charts to analyze spending.
 ## Wireframes / Mockup
 * Registration Page
-* Home page
+* Login page
+* Overview page
+* Transaction page
+* Categories page
+* Profile page
 ## Tech Stack
 * PHP
 * PL/SQL
 * Slim PHP
+* Docker
 ## Github project repository
 https://github.com/Cherdman07/Expense-Tracker
