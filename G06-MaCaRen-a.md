@@ -1,11 +1,14 @@
 ## Project Idea
-* Online Retail Store
+* Since Albertsons is a type of retail store that provides grocery foods and the like, we would like to create a project that focuses on Philtech employees as we try to resolve one of the issues when ordering food for lunch. Let's meet our "Safe Way to Grab Food."
 
 ## Goals of your project
-* To lessen the queuing when buying foods in line
-* To improve the employee's productivity
+* To lessen the queuing time when buying foods in line
+* To improve employees' productivity
 
 ## User Stories 
+Paragraph Form
+* As a Philtech employee, I want to come to the office ready to work so I can maintain my momentum. To avoid distractions, I want to order my lunch through an online website and have it delivered to my workstation, reducing waiting time and preserving my productivity flow. As a registered user, I want the ability to freely choose and customize my meals based on my preferences from the menu provided by the pantry.
+
 Bulleted Form
 * User opens a website called "Safe Way to Grab Food"
 * User prompts to Login Page and inputs his login credentials using company email and created password
@@ -13,17 +16,20 @@ Bulleted Form
 * User selects his preferred food and adds to cart
 * User views his food items in Cart Page and checks out
 * User prompts to Check Out Page and pins his workstation and preferred mode of payment (COD, Cashless)
-* User asks his confirmation to confirm his order
+* User asks his confirmation to place his order
 * User will now wait for his order to be delivered in his designated workstation
 
-Paragraph Form
-* As a Philtech employee, I want to order my lunch in online website and preferably to be delivered in my workstation to reduce the wait and be able to continue my productivity flow. As a registered account, I want to choose freely and customize my foods based on my preferences with the given menu provided by the pantry.
-
 ## Wireframes / Mockup
-* Login Page - It will ask the user to input his company email and created password to access the website. Alternatively, the user can also change his password in case of forgotten password
-* Home Page - It will display the "Lunch" section at the navbar to show the available foods for the day. In the "Featured" section, the user will be notified the free snack that will be delivered at the designated time. At the bottom part of "Featured" section, the user can also choose his preferred snack to buy
-* Cart Page - It will display all the added food items that user has selected. Editing his order can also be made in this page before checking out his order
-* Check Out Page - It will ask the user to confirm his order before processing his order
+USER SIde
+* Login Page: It will prompt the user to input their company email and created password to access the website. Alternatively, the user can change their password in case it is forgotten.
+* Home Page: It will display the "Lunch" and "Snack" sections, showing the available food options for the day. In the "Featured" section, the user will also be notified of the free snack that will be delivered at the designated time.
+* Cart Page: It will display all the food items the user has selected. Editing the order can also be done on this page before checking out.
+* Check Out Page: It will ask the user to confirm their order before placing it.
+
+ADMIN SIDE
+* Home Page / Dashboard: It will display visualizations of the data gathered from customers, showing how frequently they purchase food on the website and which food items are the most purchased.
+* Order Page: It will list all the ordered food, allowing the admin to update the status of each order.
+* User Page: It will display a list of all registered users on the website.
 
 ## Tech Stack
 * Front-End: HTML, CSS and JavaScript
