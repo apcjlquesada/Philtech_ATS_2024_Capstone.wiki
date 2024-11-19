@@ -10,9 +10,10 @@ The proposed project is a facial recognition software that will aid in tracking 
 * To provide a seamless check-in and check-out experience
 
 ## User Stories
-*  ]**as a user** I would like to be able to take my attendance
+*  **as a user** I would like to be able to take my attendance
 *  **as a user** I would like to be recognised by the software
 *  **as a user** I would like to know that changing my hairstyle or wearing glasses will not affect my attendance checking experience
+*  **as a user** I would like to be able to access my real-time attendance data
  
 
 ## Wireframes / Mockup
