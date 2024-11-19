@@ -55,9 +55,10 @@ Develop a Password Management System that securely stores and manages user passw
 
 **Ian**
 * Modals
+* User Stories
 * UI
 
 **Rysal**
 * Homepage
-* User Stories
+* Generate Password
 * Wireframe
