@@ -7,7 +7,7 @@ The proposed project is a facial recognition software that will aid in tracking 
 * Use the facial recognition software to identify the employee with 100% accuracy 
 
 ## User Stories
-
+*  *as a user* I would like to be able to take my attendance
 
 
 ## Wireframes / Mockup
