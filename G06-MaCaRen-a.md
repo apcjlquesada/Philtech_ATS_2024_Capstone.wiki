@@ -26,6 +26,8 @@ USER SIde
 * Cart Page: It will display all the food items the user has selected. Editing the order can also be done on this page before checking out.
 * Check Out Page: It will ask the user to confirm their order before placing it.
 
+Wireframe link: https://www.figma.com/design/VKQvPDjuYaGAFJ6CKnC4RE/Untitled?node-id=0-1&t=NvJ97OlwNTg5ICYQ-1
+
 ADMIN SIDE
 * Home Page / Dashboard: It will display visualizations of the data gathered from customers, showing how frequently they purchase food on the website and which food items are the most purchased.
 * Order Page: It will list all the ordered food, allowing the admin to update the status of each order.
