@@ -46,3 +46,18 @@ Develop a Password Management System that securely stores and manages user passw
 **Integration with Other Services**
 * **Overview:** Allow integration with other services and applications, such as browser extensions and mobile apps.
 * **Benefit:** Enhances the usability and convenience of the password management system.
+
+## Contributions
+**Jufel**
+* Login & Logout
+* Account Creation
+* PowerPoint Presentation
+
+**Ian**
+* Modals
+* UI
+
+**Rysal**
+* Homepage
+* User Stories
+* Wireframe
