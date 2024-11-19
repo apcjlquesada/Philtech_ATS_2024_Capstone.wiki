@@ -31,6 +31,10 @@ Develop a Password Management System that securely stores and manages user passw
 * **Overview:** Add an extra layer of security by implementing 2FA. Users will need to provide a second form of identification, such as a code sent to their mobile device, in addition to their password.
 * **Benefit:** Enhances security by making it harder for unauthorized users to gain access.
 
+**QR Code Verification for Password Reveal**
+* **Overview:** Enhance the security of your password management system by introducing a QR code verification step before revealing stored passwords.
+* **Benefit:** Provides a seamless and user-friendly way to verify identity without compromising security.
+
 **Password Strength Meter**
 * **Overview:** Integrate a password strength meter that provides real-time feedback on the strength of the user's password during registration and updates.
 * **Benefit:** Encourages users to create stronger, more secure passwords.
