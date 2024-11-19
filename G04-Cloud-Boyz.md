@@ -25,3 +25,24 @@ Develop a Password Management System that securely stores and manages user passw
 
 ## Github project repository
 **Github Link:** https://github.com/1001-rsl/Cloud-Boyz.git
+
+## Additional Features
+**Two-Factor Authentication (2FA)**
+* Overview: Add an extra layer of security by implementing 2FA. Users will need to provide a second form of identification, such as a code sent to their mobile device, in addition to their password.
+* Benefit: Enhances security by making it harder for unauthorized users to gain access.
+
+**Password Strength Meter**
+* Overview: Integrate a password strength meter that provides real-time feedback on the strength of the user's password during registration and updates.
+* Benefit: Encourages users to create stronger, more secure passwords.
+
+**Password Expiry and Rotation**
+* Overview: Implement a feature that prompts users to change their passwords periodically.
+* Benefit: Reduces the risk of long-term password exposure and encourages regular updates.
+
+**Secure Password Sharing**
+* Overview: Allow users to securely share passwords with trusted contacts through encrypted channels.
+* Benefit: Facilitates secure collaboration without compromising password security.
+
+**Integration with Other Services**
+* Overview: Allow integration with other services and applications, such as browser extensions and mobile apps.
+* Benefit: Enhances the usability and convenience of the password management system.
