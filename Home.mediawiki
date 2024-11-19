@@ -1,7 +1,7 @@
 Welcome to the Philtech_ATS_2024_Capstone wiki!
 * [[Class Notes ]]
 
-*Wednesday November 20 Presentation Schedule
+*Wednesday November 20 Presentation Schedule Lab 206
 **8:00-8:20 Group 02 JadJanKen
 **8:30-8:50 Group 04 Cloud Boyz
 **9:00-9:20 Group 06 MaCaRen-a
