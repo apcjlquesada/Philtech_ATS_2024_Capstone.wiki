@@ -1,6 +1,17 @@
 Welcome to the Philtech_ATS_2024_Capstone wiki!
 * [[Class Notes ]]
 
+*Wednesday November 20 Presentation Schedule
+**8:00-8:20 Group 02 JadJanKen
+**8:30-8:50 Group 04 Cloud Boyz
+**9:00-9:20 Group 06 MaCaRen-a
+**
+**10:00-10:20 Group 01 JUBERY
+**10:30-10:50 Group 07 Philtech Group 7
+**11:00-11:20 Group 03 JDK
+**11:30-11:50 Group 05 HI 5
+
+
 <h4>Philtech Accelerated Tech Series  Capstone Workshop </h4>
 
 ==Group 01 JU BE RY  ==
