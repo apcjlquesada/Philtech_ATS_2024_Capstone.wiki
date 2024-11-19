@@ -22,7 +22,8 @@ The proposed project is a facial recognition software that will aid in tracking 
 
 ## Tech Stack
 
-* Front-End/Back-End: Python (Flask*)
+* Front-End: HTML
+* Back-End: Python (Flask*)
 * AI: Python
 * Database: Postgre SQL
 
