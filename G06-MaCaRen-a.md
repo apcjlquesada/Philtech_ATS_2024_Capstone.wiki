@@ -7,7 +7,7 @@
 
 ## User Stories 
 Paragraph Form
-* As a Philtech employee, I want to come to the office ready to work so I can maintain my momentum. To avoid distractions, I want to order my lunch through an online website and have it delivered to my workstation, reducing waiting time and preserving my productivity flow. As a registered user, I want the ability to freely choose and customize my meals based on my preferences from the menu provided by the pantry.
+* As a Philtech employee, I want to come to the office ready to work so I can maintain my momentum. To keep up my momentum at work, I want to order my lunch through an online website and have it delivered to my workstation, reducing waiting time and preserving my productivity flow. I also want the ability to freely choose my meals based on my preferences from the menu provided by the pantry.
 
 Bulleted Form
 * User opens a website called "Safe Way to Grab Food"
@@ -34,8 +34,8 @@ ADMIN SIDE
 * User Page: It will display a list of all registered users on the website.
 
 ## Tech Stack
-* Front-End: HTML, CSS and Python, Django
-* Back-End: Python and MySQL
+* Front-End: HTML, CSS and JavaScript
+* Back-End: Python, Django and MySQL
 
 ## Github project repository
 * https://github.com/renzyngineer/SafeWayToGrabFood.git
