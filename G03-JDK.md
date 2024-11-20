@@ -35,7 +35,7 @@ Track time spent on projects: This is the most basic goal of a timesheet tracker
 ### **Framework:** 
 * Flutter Framework
 ### **Database:** 
-* MySQL
+* SQLite
 ###  **Programming Language:** 
 * Dart Language
 
